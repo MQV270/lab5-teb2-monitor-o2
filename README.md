@@ -1,2 +1,10 @@
-# lab5-teb2-monitor-o2
-Archivos de simulación en LTspice y datos del Laboratorio 5 - Mantenimiento preventivo y predictivo de un monitor de O2
+# Laboratorio 5 – Mantenimiento Preventivo y Predictivo de un Monitor de O₂
+
+Repositorio público con los archivos de simulación en LTspice, datos clínicos y registros utilizados en el Laboratorio 5 de Taller de Equipos Biomédicos 2.
+
+
+## Software requerido
+- **LTspice**.
+
+## Contenido del repositorio
+- `Lab5.asc`: Esquemático paramétrico 
